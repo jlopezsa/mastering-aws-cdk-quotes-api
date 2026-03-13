@@ -63,3 +63,7 @@ $ cdk bootstrap --profile profile_name
 # Infraestructure
 
 ![Lambda Diagram](images/lambda_diagram.png)
+
+# AWS Infraestructure, AWS Regions and Available Zones
+
+![Lambda Diagram aws](images/lambda_diagram_aws.svg)
